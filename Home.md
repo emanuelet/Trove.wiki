@@ -30,3 +30,5 @@ Then in my preferences XML:
 `<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
     <com.example.android.VersionPreference android:title="Version" />
 </PreferenceScreen>`
+
+[https://github.com/alexjlockwood/worker-fragments/blob/master/src/com/adp/retaintask/TaskFragment.java](https://github.com/alexjlockwood/worker-fragments/blob/master/src/com/adp/retaintask/TaskFragment.java)
