@@ -3,6 +3,8 @@ Welcome to the Trove wiki!
 TODO:
 * landscape layout
 * fetching images
+* last element on the list for next results
+
 
 LESS PRIORITY TODO:
 * navigation drawer
