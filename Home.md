@@ -2,9 +2,7 @@ Welcome to the Trove wiki!
 
 TODO:
 * landscape layout
-* fetching image
-* search suggestions
-* 
+* fetching images
 
 LESS PRIORITY TODO:
 * navigation drawer
